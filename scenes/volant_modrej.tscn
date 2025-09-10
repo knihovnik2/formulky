@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bat7im6gqd6mi"]
+
+[ext_resource type="Script" path="res://scripts/volant_modrej.gd" id="1_ogcsm"]
+[ext_resource type="Texture2D" uid="uid://d00i02dwxn54b" path="res://graphics/volant_modrej.png" id="2_hq34p"]
+
+[node name="volant_modrej" type="Node2D"]
+script = ExtResource("1_ogcsm")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_hq34p")

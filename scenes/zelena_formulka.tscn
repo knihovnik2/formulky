@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://lrvhv85spmoy"]
+
+[ext_resource type="Script" path="res://scripts/zelena_formulka.gd" id="1_l0xom"]
+[ext_resource type="Texture2D" uid="uid://cdo1poq6pra67" path="res://graphics/zelena_formulka.png" id="2_5oqwg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ppkf8"]
+size = Vector2(80, 218)
+
+[node name="zelena_formulka" type="CharacterBody2D"]
+script = ExtResource("1_l0xom")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_5oqwg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ppkf8")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.2
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

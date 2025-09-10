@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://ccp311akd56sa"]
+
+[ext_resource type="Texture2D" uid="uid://ciy8qets8utc" path="res://graphics/winner_scene_modra.png" id="1_yowpu"]
+[ext_resource type="FontFile" uid="uid://dth0ndst1om5m" path="res://graphics/kongtext/kongtext.ttf" id="2_qi6hf"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="WinnerSceneModra" type="Sprite2D" parent="."]
+position = Vector2(1170, 540)
+scale = Vector2(1.11111, 1.11111)
+texture = ExtResource("1_yowpu")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_left = 1022.0
+offset_top = 541.0
+offset_right = 2243.0
+offset_bottom = 711.0
+theme_override_fonts/normal_font = ExtResource("2_qi6hf")
+theme_override_font_sizes/normal_font_size = 150
+text = "CHAMPION"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="."]
+offset_left = 1115.0
+offset_top = 287.0
+offset_right = 2256.0
+offset_bottom = 563.0
+theme_override_fonts/normal_font = ExtResource("2_qi6hf")
+theme_override_font_sizes/normal_font_size = 250
+bbcode_enabled = true
+text = "[color=blue]BLUE[/color]"

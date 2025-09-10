@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bmm2w1i77hcfk"]
+
+[ext_resource type="Script" path="res://scripts/cervena_formulka.gd" id="1_5mh45"]
+[ext_resource type="Texture2D" uid="uid://by8l7xt6g5tl1" path="res://graphics/cervena_formulka.png" id="1_w4ehg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8v1uq"]
+size = Vector2(80, 218)
+
+[node name="cervena_formulka" type="CharacterBody2D"]
+script = ExtResource("1_5mh45")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_w4ehg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_8v1uq")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.2
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

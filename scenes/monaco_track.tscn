@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://bec8ckblov7wm"]
+
+[ext_resource type="Texture2D" uid="uid://dy5xe4jh22u37" path="res://graphics/BudgetMonaco.png" id="1_dpkj5"]
+
+[node name="monaco_track" type="Node2D"]
+scale = Vector2(3.4, 2.85)
+
+[node name="trackBG" type="Sprite2D" parent="."]
+texture = ExtResource("1_dpkj5")
+
+[node name="inside_border" type="StaticBody2D" parent="."]
+
+[node name="inside_border" type="CollisionPolygon2D" parent="inside_border"]
+position = Vector2(-344, -189)
+polygon = PackedVector2Array(110, 243, 97, 299, 217, 153, 234, 142, 253, 137, 272, 138, 505, 200, 520, 200, 555, 192, 630, 132, 579, 100, 576.269, 125.67, 574, 147, 566, 166, 555, 179, 546, 185, 528, 187, 244, 116, 221, 130, 196, 150, 159, 184, 119, 230)
+
+[node name="ouside_border_1" type="StaticBody2D" parent="."]
+
+[node name="ouside_border_1" type="CollisionPolygon2D" parent="ouside_border_1"]
+position = Vector2(-344, -189)
+polygon = PackedVector2Array(85, 192, 144, 129, 186, 92, 217, 72, 238, 65, 249, 65, 274, 71, 457.973, 117.909, 525, 135, 533, 64, 539, 52, 549, 43, 563, 39, 585, 44, 671, 98, 680, 108, 687, 122, 687, 130, 689, 130, 689, 91, 586, 4, 535, 38, 509, 108, 258, 42, 191, 52, 57, 169, 6, 224, 0, 326, 41, 320, 58, 239, 64, 221)
+
+[node name="ouside_border_2" type="StaticBody2D" parent="."]
+
+[node name="ouside_border_2" type="CollisionPolygon2D" parent="ouside_border_2"]
+position = Vector2(-343, -189)
+polygon = PackedVector2Array(41, 320, 42, 336, 51, 351, 66, 362, 87, 364, 108, 358, 124, 347, 251, 191, 260, 188, 497, 251, 520, 252, 549, 246, 580, 237, 673, 161, 683, 147, 687, 130, 690, 131, 686, 166, 668.975, 179.833, 590, 244, 559, 264, 453, 269, 276, 211, 168, 332, 132, 376, 34, 376, 6, 325)
+
+[node name="pole_pos" type="Marker2D" parent="."]
+position = Vector2(-157.353, -45.2632)

@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://r18v2tkssfqd"]
+
+[ext_resource type="Texture2D" uid="uid://ct5f5xw6ue7jt" path="res://graphics/winner_scene_zelena.png" id="1_ichmr"]
+[ext_resource type="FontFile" uid="uid://dth0ndst1om5m" path="res://graphics/kongtext/kongtext.ttf" id="2_2e5ua"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="WinnerSceneZelena" type="Sprite2D" parent="."]
+position = Vector2(1170, 540)
+scale = Vector2(1.11111, 1.11111)
+texture = ExtResource("1_ichmr")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_left = 1022.0
+offset_top = 541.0
+offset_right = 2243.0
+offset_bottom = 711.0
+theme_override_fonts/normal_font = ExtResource("2_2e5ua")
+theme_override_font_sizes/normal_font_size = 150
+text = "CHAMPION"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="."]
+offset_left = 1000.0
+offset_top = 279.0
+offset_right = 2407.0
+offset_bottom = 555.0
+theme_override_fonts/normal_font = ExtResource("2_2e5ua")
+theme_override_font_sizes/normal_font_size = 250
+bbcode_enabled = true
+text = "[color=green]GREEN[/color]"

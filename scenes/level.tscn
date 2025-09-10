@@ -1,0 +1,261 @@
+[gd_scene load_steps=19 format=3 uid="uid://b4lelrpn8f457"]
+
+[ext_resource type="Script" path="res://scripts/level.gd" id="1_1rpfv"]
+[ext_resource type="PackedScene" uid="uid://bec8ckblov7wm" path="res://scenes/monaco_track.tscn" id="1_2pj5p"]
+[ext_resource type="PackedScene" uid="uid://bmm2w1i77hcfk" path="res://scenes/cervena_formulka.tscn" id="2_5rgvp"]
+[ext_resource type="PackedScene" uid="uid://cvriidwfnxkq8" path="res://scenes/volant.tscn" id="5_3pxvx"]
+[ext_resource type="Texture2D" uid="uid://56wx2qxrrji1" path="res://graphics/medaile_1_misto.png" id="5_ovpgv"]
+[ext_resource type="Texture2D" uid="uid://dut6opntlc2an" path="res://graphics/medaile_2_misto.png" id="6_ohy62"]
+[ext_resource type="Texture2D" uid="uid://bp0f04ynad21v" path="res://graphics/medaile_3_misto.png" id="7_0te16"]
+[ext_resource type="PackedScene" uid="uid://dn0fr51nb8r4" path="res://scenes/volant_zelenej.tscn" id="8_7f1r2"]
+[ext_resource type="Texture2D" uid="uid://dl7cg5ytosktq" path="res://graphics/medaile_4_misto.png" id="8_hn6l3"]
+[ext_resource type="PackedScene" uid="uid://cq4ivi7vpwvep" path="res://scenes/modra_formulka.tscn" id="9_sggcg"]
+[ext_resource type="PackedScene" uid="uid://bat7im6gqd6mi" path="res://scenes/volant_modrej.tscn" id="10_myosp"]
+[ext_resource type="PackedScene" uid="uid://ct65reeo713hn" path="res://scenes/volant_zlutej.tscn" id="10_yg5qx"]
+[ext_resource type="FontFile" uid="uid://dth0ndst1om5m" path="res://graphics/kongtext/kongtext.ttf" id="11_fp3a4"]
+[ext_resource type="PackedScene" uid="uid://cr55u7kjttdpd" path="res://scenes/zluta_formulka.tscn" id="12_q4h1h"]
+[ext_resource type="PackedScene" uid="uid://lrvhv85spmoy" path="res://scenes/zelena_formulka.tscn" id="13_d2fnm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wl7g8"]
+size = Vector2(80, 218)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ewohq"]
+size = Vector2(80, 218)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g5psj"]
+size = Vector2(21, 66.4746)
+
+[node name="level" type="Node2D"]
+process_mode = 3
+script = ExtResource("1_1rpfv")
+
+[node name="monaco_track" parent="." instance=ExtResource("1_2pj5p")]
+process_mode = 1
+z_index = -3
+position = Vector2(1169, 538)
+
+[node name="cervena_formulka" parent="." groups=["cervena_formulka"] instance=ExtResource("2_5rgvp")]
+process_mode = 1
+position = Vector2(599, 423)
+rotation = 0.842994
+scale = Vector2(0.528, 0.528)
+
+[node name="modra_formulka" parent="." instance=ExtResource("9_sggcg")]
+process_mode = 1
+position = Vector2(498, 421)
+rotation = 0.842994
+scale = Vector2(0.528, 0.528)
+
+[node name="zelena_formulka" parent="." groups=["zelena_formulka"] instance=ExtResource("13_d2fnm")]
+process_mode = 1
+position = Vector2(466, 532)
+rotation = 0.842994
+scale = Vector2(0.528, 0.528)
+
+[node name="zluta_formulka" parent="." groups=["zluta_formulka"] instance=ExtResource("12_q4h1h")]
+process_mode = 1
+position = Vector2(365, 537)
+rotation = 0.842994
+scale = Vector2(0.528, 0.528)
+
+[node name="volant" parent="." instance=ExtResource("5_3pxvx")]
+process_mode = 1
+position = Vector2(2120, 860)
+scale = Vector2(0.85, 0.85)
+
+[node name="volant_modrej" parent="." instance=ExtResource("10_myosp")]
+process_mode = 1
+position = Vector2(220, 220)
+scale = Vector2(0.85, 0.85)
+
+[node name="volant_zelenej" parent="." instance=ExtResource("8_7f1r2")]
+process_mode = 1
+position = Vector2(220, 860)
+scale = Vector2(0.85, 0.85)
+
+[node name="volant_zlutej" parent="." instance=ExtResource("10_yg5qx")]
+process_mode = 1
+position = Vector2(2120, 220)
+scale = Vector2(0.85, 0.85)
+
+[node name="zed_cilovejch_kobek" type="StaticBody2D" parent="."]
+process_mode = 1
+position = Vector2(1516, 110)
+scale = Vector2(0.528, 0.528)
+
+[node name="zed_cilovejch_kobek" type="CollisionPolygon2D" parent="zed_cilovejch_kobek"]
+polygon = PackedVector2Array(-261.364, -109.848, -261.364, 109.848, -178.031, 109.848, -178.031, -109.848, -147.728, -109.848, -147.728, 109.848, -64.3943, 109.848, -64.3943, -109.848, -34.0913, -109.848, -34.0913, 109.848, 49.2422, 109.848, 49.2422, -109.848, 79.5452, -109.848, 79.5452, 109.848, 162.878, 109.848, 162.878, -109.848, -257.576, -109.848, -257.576, -115.53, 170.454, -115.53, 170.454, 117.424, -267.046, 117.424, -267.046, -115.53, -257.576, -115.53, -257.576, -109.848)
+
+[node name="cilovy_kobky" type="Sprite2D" parent="."]
+process_mode = 1
+
+[node name="cilova_kobka_1" type="CollisionShape2D" parent="cilovy_kobky"]
+position = Vector2(1400, 110)
+scale = Vector2(0.528, 0.528)
+shape = SubResource("RectangleShape2D_wl7g8")
+
+[node name="cilova_kobka_2" type="CollisionShape2D" parent="cilovy_kobky"]
+position = Vector2(1460, 110)
+scale = Vector2(0.528, 0.528)
+shape = SubResource("RectangleShape2D_ewohq")
+
+[node name="cilova_kobka_3" type="CollisionShape2D" parent="cilovy_kobky"]
+position = Vector2(1520, 110)
+scale = Vector2(0.528, 0.528)
+shape = SubResource("RectangleShape2D_wl7g8")
+
+[node name="cilova_kobka_4" type="CollisionShape2D" parent="cilovy_kobky"]
+position = Vector2(1580, 110)
+scale = Vector2(0.528, 0.528)
+shape = SubResource("RectangleShape2D_wl7g8")
+
+[node name="medaile_1_misto" type="Sprite2D" parent="cilovy_kobky"]
+position = Vector2(1400, 200)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("5_ovpgv")
+
+[node name="medaile_2_misto" type="Sprite2D" parent="cilovy_kobky"]
+position = Vector2(1460, 200)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("6_ohy62")
+
+[node name="medaile_3_misto" type="Sprite2D" parent="cilovy_kobky"]
+position = Vector2(1520, 200)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("7_0te16")
+
+[node name="medaile_4_misto" type="Sprite2D" parent="cilovy_kobky"]
+position = Vector2(1580, 200)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("8_hn6l3")
+
+[node name="checkpoints" type="Node" parent="."]
+
+[node name="finish_line" type="Area2D" parent="checkpoints"]
+position = Vector2(1169, 538)
+scale = Vector2(3.4, 2.85)
+
+[node name="finish_line" type="CollisionShape2D" parent="checkpoints/finish_line"]
+position = Vector2(-149, -74)
+rotation = -0.760963
+shape = SubResource("RectangleShape2D_g5psj")
+
+[node name="checkpoint_1" type="Area2D" parent="checkpoints"]
+position = Vector2(1169, 538)
+scale = Vector2(3.4, 2.85)
+
+[node name="checkpoint_1" type="CollisionShape2D" parent="checkpoints/checkpoint_1"]
+position = Vector2(152, -40)
+rotation = 0.254818
+shape = SubResource("RectangleShape2D_g5psj")
+
+[node name="checkpoint_2" type="Area2D" parent="checkpoints"]
+position = Vector2(1169, 538)
+scale = Vector2(3.4, 2.85)
+
+[node name="checkpoint_2" type="CollisionShape2D" parent="checkpoints/checkpoint_2"]
+position = Vector2(272, -26)
+rotation = 2.41379
+shape = SubResource("RectangleShape2D_g5psj")
+
+[node name="checkpoint_3" type="Area2D" parent="checkpoints"]
+position = Vector2(1169, 538)
+scale = Vector2(3.4, 2.85)
+
+[node name="checkpoint_3" type="CollisionShape2D" parent="checkpoints/checkpoint_3"]
+position = Vector2(54, 1)
+rotation = 0.254818
+shape = SubResource("RectangleShape2D_g5psj")
+
+[node name="checkpoint_4-DRS" type="Area2D" parent="checkpoints"]
+position = Vector2(1169, 538)
+scale = Vector2(3.4, 2.85)
+
+[node name="checkpoint_4-DRS" type="CollisionShape2D" parent="checkpoints/checkpoint_4-DRS"]
+position = Vector2(-252, 139)
+rotation = 0.254818
+shape = SubResource("RectangleShape2D_g5psj")
+
+[node name="scoreboard" type="RichTextLabel" parent="."]
+process_mode = 1
+offset_left = 719.0
+offset_top = 765.0
+offset_right = 1889.0
+offset_bottom = 989.0
+theme_override_fonts/normal_font = ExtResource("11_fp3a4")
+theme_override_font_sizes/normal_font_size = 56
+bbcode_enabled = true
+metadata/_edit_use_anchors_ = true
+
+[node name="1_place" type="ColorRect" parent="scoreboard"]
+process_mode = 1
+z_index = -1
+layout_mode = 0
+offset_right = 1170.0
+offset_bottom = 56.0
+color = Color(0.4, 0.4, 0.4, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="2_place" type="ColorRect" parent="scoreboard"]
+process_mode = 1
+z_index = -1
+layout_mode = 0
+offset_top = 56.0
+offset_right = 1170.0
+offset_bottom = 112.0
+color = Color(0.4, 0.4, 0.4, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="3_place" type="ColorRect" parent="scoreboard"]
+process_mode = 1
+z_index = -1
+layout_mode = 0
+offset_top = 112.0
+offset_right = 1170.0
+offset_bottom = 168.0
+color = Color(0.4, 0.4, 0.4, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="4_place" type="ColorRect" parent="scoreboard"]
+process_mode = 1
+z_index = -1
+layout_mode = 0
+offset_top = 168.0
+offset_right = 1170.0
+offset_bottom = 224.0
+color = Color(0.400698, 0.400698, 0.400698, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="scoreboard_outline" type="ColorRect" parent="."]
+process_mode = 1
+z_index = -2
+offset_left = 709.0
+offset_top = 755.0
+offset_right = 1899.0
+offset_bottom = 999.0
+color = Color(0, 0, 0, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="screen_fade_in" type="ColorRect" parent="."]
+offset_left = -1.0
+offset_top = -1.0
+offset_right = 2372.0
+offset_bottom = 1099.0
+color = Color(0, 0, 0, 0.8)
+metadata/_edit_use_anchors_ = true
+
+[node name="odpocet" type="RichTextLabel" parent="."]
+offset_left = 951.0
+offset_top = 311.0
+offset_right = 1353.0
+offset_bottom = 715.0
+theme_override_fonts/normal_font = ExtResource("11_fp3a4")
+theme_override_font_sizes/normal_font_size = 400
+text = "3"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="body_entered" from="checkpoints/finish_line" to="." method="_on_finish_line_body_entered"]
+[connection signal="body_entered" from="checkpoints/checkpoint_1" to="." method="_on_checkpoint_1_body_entered"]
+[connection signal="body_entered" from="checkpoints/checkpoint_2" to="." method="_on_checkpoint_2_body_entered"]
+[connection signal="body_entered" from="checkpoints/checkpoint_3" to="." method="_on_checkpoint_3_body_entered"]
+[connection signal="body_entered" from="checkpoints/checkpoint_4-DRS" to="." method="_on_checkpoint_4drs_body_entered"]

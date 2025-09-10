@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://cr55u7kjttdpd"]
+
+[ext_resource type="Texture2D" uid="uid://2j41g4ygkckn" path="res://graphics/zluta_formulka.png" id="1_ea73q"]
+[ext_resource type="Script" path="res://scripts/zluta_formulka.gd" id="1_feg0u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u2mpv"]
+size = Vector2(80, 218)
+
+[node name="zluta_formulka" type="CharacterBody2D"]
+script = ExtResource("1_feg0u")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_ea73q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_u2mpv")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.2
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

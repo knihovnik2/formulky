@@ -1,0 +1,227 @@
+[gd_scene load_steps=20 format=3 uid="uid://bacoxnjt0hf7o"]
+
+[ext_resource type="Script" path="res://scripts/evaluation.gd" id="1_0lnib"]
+[ext_resource type="Texture2D" uid="uid://bq1h2vsguo7xp" path="res://graphics/faces/face_red_smile.png" id="1_m3dp6"]
+[ext_resource type="Texture2D" uid="uid://cvtt5g2iie8ug" path="res://graphics/faces/face_red_eh.png" id="2_2bmbg"]
+[ext_resource type="Script" path="res://scripts/background.gd" id="2_10glk"]
+[ext_resource type="Texture2D" uid="uid://dbcrmnqq6vico" path="res://graphics/faces/face_red_surprise.png" id="3_2owlf"]
+[ext_resource type="Texture2D" uid="uid://bgnfbndnndrkd" path="res://graphics/faces/face_red_sad.png" id="4_hospv"]
+[ext_resource type="Texture2D" uid="uid://bvmns22mj44kt" path="res://graphics/faces/face_blue_smile.png" id="5_stumk"]
+[ext_resource type="Texture2D" uid="uid://r3tbpi87fb2y" path="res://graphics/faces/face_blue_eh.png" id="6_mpjni"]
+[ext_resource type="Texture2D" uid="uid://bfmddtsbcld22" path="res://graphics/faces/face_blue_surprise.png" id="7_hdt1u"]
+[ext_resource type="Texture2D" uid="uid://ckanktiefepko" path="res://graphics/faces/face_blue_sad.png" id="8_hfibq"]
+[ext_resource type="Texture2D" uid="uid://dh27g5oeaxbfk" path="res://graphics/faces/face_green_smile.png" id="9_3s8ao"]
+[ext_resource type="Texture2D" uid="uid://bl32ow0f7am5b" path="res://graphics/faces/face_green_eh.png" id="10_el5o5"]
+[ext_resource type="Texture2D" uid="uid://duxl76a2gtr3r" path="res://graphics/faces/face_green_surprise.png" id="11_huqmq"]
+[ext_resource type="Texture2D" uid="uid://dl6ruiqvdjp2o" path="res://graphics/faces/face_green_sad.png" id="12_pqk6b"]
+[ext_resource type="Texture2D" uid="uid://dcokhhoi6hhas" path="res://graphics/faces/face_yellow_smile.png" id="13_fu6kk"]
+[ext_resource type="Texture2D" uid="uid://ckd2uoa5mj770" path="res://graphics/faces/face_yellow_eh.png" id="14_kne0u"]
+[ext_resource type="Texture2D" uid="uid://delicelc7n2ia" path="res://graphics/faces/face_yellow_surprise.png" id="15_8l0mj"]
+[ext_resource type="Texture2D" uid="uid://l1aoqthpd64f" path="res://graphics/faces/face_yellow_sad.png" id="16_lth3r"]
+[ext_resource type="FontFile" uid="uid://dth0ndst1om5m" path="res://graphics/kongtext/kongtext.ttf" id="18_5ipr1"]
+
+[node name="evaluation" type="Node2D"]
+script = ExtResource("1_0lnib")
+
+[node name="background" type="ColorRect" parent="."]
+z_index = -3
+offset_right = 2340.0
+offset_bottom = 1080.0
+color = Color(0, 1, 1, 0.501961)
+script = ExtResource("2_10glk")
+
+[node name="red_faces" type="Node" parent="."]
+
+[node name="FaceRedSmile" type="Sprite2D" parent="red_faces"]
+position = Vector2(2040, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_m3dp6")
+
+[node name="FaceRedEh" type="Sprite2D" parent="red_faces"]
+position = Vector2(2040, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_2bmbg")
+
+[node name="FaceRedSurprise" type="Sprite2D" parent="red_faces"]
+position = Vector2(2040, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_2owlf")
+
+[node name="FaceRedSad" type="Sprite2D" parent="red_faces"]
+position = Vector2(2040, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("4_hospv")
+
+[node name="blue_faces" type="Node" parent="."]
+
+[node name="FaceBlueSmile" type="Sprite2D" parent="blue_faces"]
+position = Vector2(300, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("5_stumk")
+
+[node name="FaceBlueEh" type="Sprite2D" parent="blue_faces"]
+position = Vector2(300, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("6_mpjni")
+
+[node name="FaceBlueSurprise" type="Sprite2D" parent="blue_faces"]
+position = Vector2(300, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_hdt1u")
+
+[node name="FaceBlueSad" type="Sprite2D" parent="blue_faces"]
+position = Vector2(300, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("8_hfibq")
+
+[node name="green_faces" type="Node" parent="."]
+
+[node name="FaceGreenSmile" type="Sprite2D" parent="green_faces"]
+position = Vector2(300, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("9_3s8ao")
+
+[node name="FaceGreenEh" type="Sprite2D" parent="green_faces"]
+position = Vector2(300, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("10_el5o5")
+
+[node name="FaceGreenSurprise" type="Sprite2D" parent="green_faces"]
+position = Vector2(300, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("11_huqmq")
+
+[node name="FaceGreenSad" type="Sprite2D" parent="green_faces"]
+position = Vector2(300, 1500)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("12_pqk6b")
+
+[node name="yellow_faces" type="Node" parent="."]
+
+[node name="FaceYellowSmile" type="Sprite2D" parent="yellow_faces"]
+position = Vector2(2040, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("13_fu6kk")
+
+[node name="FaceYellowEh" type="Sprite2D" parent="yellow_faces"]
+position = Vector2(2040, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("14_kne0u")
+
+[node name="FaceYellowSurprise" type="Sprite2D" parent="yellow_faces"]
+position = Vector2(2040, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("15_8l0mj")
+
+[node name="FaceYellowSad" type="Sprite2D" parent="yellow_faces"]
+position = Vector2(2040, -460)
+rotation = 3.14159
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("16_lth3r")
+
+[node name="spravny_objevovani_faces" type="Timer" parent="."]
+wait_time = 0.01
+autostart = true
+
+[node name="spravny_objevovani_leaderboardy" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+
+[node name="zacit_dalsi_kolo" type="Timer" parent="."]
+wait_time = 10.0
+one_shot = true
+
+[node name="leaderboard" type="RichTextLabel" parent="."]
+z_index = 1
+offset_left = 668.0
+offset_top = 272.0
+offset_right = 1551.0
+offset_bottom = 662.0
+theme_override_fonts/normal_font = ExtResource("18_5ipr1")
+theme_override_font_sizes/normal_font_size = 95
+bbcode_enabled = true
+
+[node name="leaderboard_background" type="ColorRect" parent="leaderboard"]
+z_index = -1
+layout_mode = 0
+offset_left = -831.0
+offset_top = -272.0
+offset_right = 1645.0
+offset_bottom = 814.0
+color = Color(0, 0.784314, 0.784314, 1)
+
+[node name="leaderboard_outline" type="ColorRect" parent="."]
+z_index = -1
+offset_left = 648.0
+offset_top = 252.0
+offset_right = 1571.0
+offset_bottom = 682.0
+color = Color(0, 0, 0, 1)
+
+[node name="drivers_championship_napis" type="RichTextLabel" parent="."]
+offset_left = 589.0
+offset_top = 181.0
+offset_right = 1666.0
+offset_bottom = 236.0
+theme_override_fonts/normal_font = ExtResource("18_5ipr1")
+theme_override_font_sizes/normal_font_size = 50
+bbcode_enabled = true
+text = "[color=black]DRIVERS CHAMPIONSHIP:[/color]"
+
+[node name="fastest_lap" type="RichTextLabel" parent="."]
+z_index = 1
+offset_left = 780.0
+offset_top = 769.0
+offset_right = 1443.0
+offset_bottom = 829.0
+theme_override_fonts/normal_font = ExtResource("18_5ipr1")
+theme_override_font_sizes/normal_font_size = 50
+bbcode_enabled = true
+
+[node name="fastest_lap_background" type="ColorRect" parent="fastest_lap"]
+z_index = -1
+layout_mode = 0
+offset_left = -27.0
+offset_top = -42.0
+offset_right = 750.0
+offset_bottom = 112.0
+color = Color(0, 0.784314, 0.784314, 1)
+
+[node name="fastest_lap_outline" type="ColorRect" parent="."]
+z_index = -1
+offset_left = 760.0
+offset_top = 749.0
+offset_right = 1463.0
+offset_bottom = 849.0
+color = Color(0, 0, 0, 1)
+
+[node name="fastest_lap_napis" type="RichTextLabel" parent="."]
+offset_left = 757.0
+offset_top = 695.0
+offset_right = 1314.0
+offset_bottom = 750.0
+theme_override_fonts/normal_font = ExtResource("18_5ipr1")
+theme_override_font_sizes/normal_font_size = 45
+bbcode_enabled = true
+text = "[color=black]Fastest Lap:[/color]"
+
+[node name="napis_ziskanejch_bodu" type="RichTextLabel" parent="."]
+z_index = 1
+offset_left = 1579.0
+offset_top = 272.0
+offset_right = 1896.0
+offset_bottom = 662.0
+theme_override_fonts/normal_font = ExtResource("18_5ipr1")
+theme_override_font_sizes/normal_font_size = 95
+bbcode_enabled = true
+
+[connection signal="timeout" from="spravny_objevovani_faces" to="." method="_on_spravny_objevovani_faces_timeout"]
+[connection signal="timeout" from="spravny_objevovani_leaderboardy" to="." method="_on_spravny_objevovani_leaderboardy_timeout"]
+[connection signal="timeout" from="zacit_dalsi_kolo" to="." method="_on_zacit_dalsi_kolo_timeout"]

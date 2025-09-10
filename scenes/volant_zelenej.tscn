@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dn0fr51nb8r4"]
+
+[ext_resource type="Texture2D" uid="uid://c16j1yplwyy1c" path="res://graphics/volant_zelenej.png" id="1_gl46u"]
+[ext_resource type="Script" path="res://scripts/volant_zelenej.gd" id="1_ls34r"]
+
+[node name="volant_zelenej" type="Node2D"]
+script = ExtResource("1_ls34r")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_gl46u")

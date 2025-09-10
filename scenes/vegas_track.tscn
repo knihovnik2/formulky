@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://cphlhvec1b6re"]
+
+[ext_resource type="Texture2D" uid="uid://dlp71tdc30j11" path="res://graphics/BudgetVegas.png" id="1_hjlf7"]
+
+[node name="vegas_track" type="Node2D"]
+
+[node name="BudgetVegas" type="Sprite2D" parent="."]
+texture = ExtResource("1_hjlf7")
+
+[node name="inside_border" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="inside_border"]
+polygon = PackedVector2Array(-375, -242, -351, -237, -341, -2, -335, 35, -314, 76, -289, 99, -243, 128, -177, 144, -75, 150, 113, 150, 248, 142, 281, 132, 319, 108, 402, 37, 426, 11, 442, -30, 452, -93, 438, -171, 415, -220, 384, -255, 326, -300, 487, -299, 490, 321, -222, 325, -262, 306, -433, 160, -548, 41, -501, 23, -444, -21, -408, -67, -385, -119, -374, -160, -371, -216)
+
+[node name="outside_border_1" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="outside_border_1"]
+polygon = PackedVector2Array(204, -540, 165, -525, 104, -479, 49, -390, 31, -317, 33, -265, 49, -208, 89, -165, 170, -102, 15, -99, -92, -104, -101, -317, -110, -360, -127, -392, -178, -439, -227, -461, -311, -486, -382, -501, -459, -501, -516, -486, -558, -465, -602, -430, -627, -380, -641, -323, -624, -198, -659, -196, -751, -159, -807, -114, -846, -57, -866, -5, -858, 62, -831, 109, -647, 299, -623, 325, -461, 472, -357, 540, -505, 536, -971, 102, -935, -114, -723, -262, -659, -498, -419, -525)
+
+[node name="outside_border_2" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="outside_border_2"]
+polygon = PackedVector2Array(580, -540, 627, -527, 679, -493, 713, -454, 735, -403, 742, 418, 726, 467, 701, 503, 657, 539, 846, 540, 823, -538)

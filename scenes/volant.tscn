@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cvriidwfnxkq8"]
+
+[ext_resource type="Script" path="res://scripts/volant.gd" id="1_juceh"]
+[ext_resource type="Texture2D" uid="uid://bgeo5qc18bf7q" path="res://graphics/volant.png" id="1_oa4tu"]
+
+[node name="volant" type="Node2D"]
+script = ExtResource("1_juceh")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_oa4tu")
